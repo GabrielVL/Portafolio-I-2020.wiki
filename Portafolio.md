@@ -21,6 +21,7 @@ Conceptos importantes de POO:
 * Encapsulación: En POO, se empaquetan o se envuelven operaciones y métodos en objetos; por lo tanto los objetos tienen la propiedad de **esconder** información. No deja que otros objetos puedan acceder directamente a su información. Se crea una interfaz para definir qué es de uso público y qué información es la que esconde.
 * Clase: Es un **molde** que defino cómo debería de verse el objeto, pero no lo define como tal. En un molde de cupcakes se define la forma del queque, pero se puede crear uno de sabores diferentes con el mismo molde. En POO, la clase define los atributos y métodos que el objeto va a tener. Define la forma en la que se va a instanciar un nuevo objeto.
 * Atributo: Los atributos son **variables** que están enlazadas al objeto.
+
 La próxima clase se hablará sobre:
 * Método
 * Instancia
