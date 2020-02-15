@@ -22,7 +22,7 @@ Conceptos importantes de POO:
 * Clase: Es un **molde** que defino cómo debería de verse el objeto, pero no lo define como tal. En un molde de cupcakes se define la forma del queque, pero se puede crear uno de sabores diferentes con el mismo molde. En POO, la clase define los atributos y métodos que el objeto va a tener. Define la forma en la que se va a instanciar un nuevo objeto.
 * Atributo: Los atributos son **variables** que están enlazadas al objeto.
 
-La próxima clase se hablará sobre:
+La próxima clase se hablará sobre los conceptos de POO que faltaron:
 * Método
 * Instancia
 * Herencia
