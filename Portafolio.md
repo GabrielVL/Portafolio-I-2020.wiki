@@ -27,3 +27,25 @@ La próxima clase se hablará sobre los conceptos de POO que faltaron:
 * Instancia
 * Herencia
 * Polimorfismo
+
+## Semana 2, Día 3 (19 de febrero)
+
+Conceptos de POO (continuación):
+* Método: Permiten hacer cambios en los atributos de un objeto. Definen la interfaz de un objeto. Un carro, por ejemplo, esconde la complejidad de su motor y lo limita a solo interactuar con su interfaz. Los métodos son **mensajes** enviados a un objeto específico.
+* Instancia: Es un **objeto** creado a partir de una clase. Objeto e instancia son lo mismo. La instanciación se refiere a la acción de crear un objeto a partir de una clase previamente definida. Cada instancia es una entidad por separado, por lo que modificar a un objeto no modificará al otro. Por lo tanto, los métodos se ejeutan en instancias específicas.
+* Herencia: Las clases pueden compartir atributos y métodos haciendo una **jerarquía**, ya que las clases pueden estar relacionadas con otras clases a partir de relaciones de padre-hijo. La clase padre o super clase es la clase que se usa como base para crear clases hijas, derivadas o subclases. Las subclases heredan atributos y métodos de su padre, pero también puede añadir nuevos. La herencia es una buena manera de reutilizar código.
+* Polimorfismo: Está muy relacionado con la herencia. Nos permite tratar objetos diferentes como si fueran iguales. Una subclase puede modificar los métodos heredados de su padre (override, sobreescritura). Un método abstracto no tiene los detalles de su implementación. Su opuesto sería el método concreto. Herencia + sobreescritura = polimorfismo.
+* Sobrecarga (overload): Cuando una clase mantiene dos o más métodos con el mismo nombre pero distinta función.
+* Modularidad: Permite **agrupar** abstracciones (clases) lógicamente relacionadas. Cada grupo es un módulo reutilizable que puede ser usado en diferentes módulos y clases. Esto evita el uso de copy-paste de código que necesite reutilizar. Empaquetar lógica en diferentes módulos es buena práctica. "Divide y vencerás".
+
+_Aquí se termina el tema de paradigma orientado a objetos._
+
+Luego investigamos en grupos diversos temas. A nuestro grupo le asignaron el tema de JDK.
+
+Java: Lenguaje de programación orientada a objetos iniciada en 1991 por Sun Microsystems.
+JVM: Máquina virtual de java. Las máquinas virtuales  son simulaciones de entorno que corre en un hardware. En Java, se utiliza para que el mismo código se utilice en diferentes plataformas.
+Bytecode: Los programas de Java no están compilados. Al construir un código , en vez de generar un código, genera un Bytecode.
+Java API: son paquetes de Java que contienen funcionalidades útiles.
+JRE:
+JDK: Permite crear programas de Java
+IDE: Integrated Development Environment
