@@ -49,3 +49,7 @@ Java API: son paquetes de Java que contienen funcionalidades útiles.
 JRE:
 JDK: Permite crear programas de Java
 IDE: Integrated Development Environment
+
+## Semana 2, Día 4 (21 de febrero)
+
+Repasamos los conceptos de POO con una serie de actividades en grupo. Primero listamos los conceptos lo más rápido posible en un tiempo limitado. Luego tratamos de hacer un poema que incluya todos los conceptos de POO. Finalmente, hicimos figuras de lego que representaran 3 conceptos de POO que escogimos en la pizarra, escogimos un miembro del grupo y, creyendo que el miembro explicaría nuestra figura, ese miembro se pasaba a otro grupo describiendo esa figura.
