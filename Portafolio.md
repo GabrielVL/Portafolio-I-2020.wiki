@@ -105,4 +105,4 @@ Tarea moral: buscar diferencia entre composición y agregación
 
 ## Semana 3, Día 6 (28 de febrero)
 
-Tuvimos una tutoría con Eduardo en ve de tener la clase tradicional, creando una clase Hilo, Servidor y Cliente.
+Tuvimos una tutoría con Eduardo en vez de tener la clase tradicional con Noguera, creando una clase Hilo, Servidor y Cliente para ver sockets con mayor detalle.
