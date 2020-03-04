@@ -92,7 +92,7 @@ UML está compuesto de 3 tipos de modelos:
 * Modelo Dinámico
 
 Diagrama de clases: conocido como vista estática, ya que no contiene información de comportamiento dinámico. Captura la estructura  del objeto que incluye toda las estructuras de datos y las operaciones de los datos.
-La clase se representa de la siguiente manera:![]()(añadir imagen)
+La clase se representa de la siguiente manera:![test](https://raw.githubusercontent.com/GabrielVL/Portafolio-I-2020/master/representacionClase.jpg)
 
 [Relaciones entre clases](https://elvex.ugr.es/decsai/java/pdf/3C-Relaciones.pdf):
 * Asociación: descripción de una conexión entre instancias de clases. Se representa con una línea recta.
