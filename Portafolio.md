@@ -106,3 +106,44 @@ Tarea moral: buscar diferencia entre composición y agregación
 ## Semana 3, Día 6 (28 de febrero)
 
 Tuvimos una tutoría con Eduardo en vez de tener la clase tradicional con Noguera, creando una clase Hilo, Servidor y Cliente para ver sockets con mayor detalle.
+
+## Semana 4, Día 7 (4 de marzo)
+
+Cumplimos con la tarea moral; la diferencia entre composición y agregación es que la composición es una relación **fuerte**, lo que hace que el objeto deje de existir o funcionar cuando pierde las relaciones, en cambio en la agregación se mantiene el objeto aunque pierda sus relaciones.
+
+Además, vimos más reclaciones:
+
+Realización: Clases que dependen de otra porque sus detalles los obtiene del padre.
+
+Herramientas de diagrama de clases: Algunos generan el código a partir del diagrama (forward engineering) o generar diagrama desde un código existente (reverse engineering)
+
+Algunas herramientas son: Microsoft Visio, LucidChart (cloud-based), IBM Rational Software Architect, Eclipse plugins, DIA.
+
+### Diseño orientado a objetos
+
+Existe más de una forma de resolver un problema. Este diseño se empieza a hacer cuando el proyecto recibe "greenlight", o sea cuando nos pagan. (buscar "scrum" para planificar proyectos).
+
+Proceso del diseño orientado a objetos:
+1. Modelo conceptual: Entender el dominio del problema antes de darle solución y crear un modelo conceptual, en donde se busca crear una imagen general del tamaño del problema
+2. Fase de análisis: Una investigación profunda de lo que se necesita hacer. La mayoría del tiempo el cliente no tiene claro lo que quiere, donde se pueden usar historias de usuario, desarrollo en cascada o modelos de desarrollo ágil.
+Una historia de usuario es una manera simple de pedir requerimientos. Por ejemplo: Yo como x quiero y para z.
+También se puede crear un prototipo, en donde se crea una versión muy básica del sistema o la solución que se quiere construir para mostrarle al usuario cómo se verá el resultado final.
+3. Fase de diseño: Fase final del DOO. Se crea el Diagrama de clases en 3 pasos:
+     1. Se identifican las clases: Se presta atención a los **sustantivos** de las historias de usuario. No se trata de encontrar todas las clases de  una vez o que todo esté listo al primer intento. Se pueden identificar clases que se quitarán luego
+     2. Identificar asociaciones: Se busca como las clases interactúan entre ellas. Al encontrar asociaciones puede que se quiten o creen clases nuevas. Las clases no deben de estar aisladas.
+     3. Se identifican atributos y métodos: Sustantivos = clases, adjetivos = atributos, verbos = métodos.
+
+### Patrones de diseño
+
+Un patrón es una regularidad discernible (algo que se repite y se puede entender) en el mundo real o en el diseño humano. Un diseñador experto sabe que no se deben resolver todos los problemas empezando desde 0. No reinventar la rueda. También reutilizan soluciones que se han utilizado en el pasado.
+Un patrón de diseño es una solución general reutilizable para un problema recurrente en un contexto de diseño de software. Un patron contiene una descripción de una comunicación de objetos y clases customizadas para resolver un problema general de diseño en un contexto particular.
+Un patrón puede ser pensado como buena práctica, una solución probada para un problema.
+
+Historia: EL primer catálogo de patrones de diseño fue recompilado en 1994 por "the gang of four": Erich Gamma, Richard Helm, Johnson, Vlissides. Se recompilaron buenas prácticas conocidas informalmente por muchos ingenieros. Se pueden clasificar por dos criterios: **Propósito y alcance**. El propósito refleja lo que hace el patrón, mientras que el de alcance especifica si un patrón aplica a clases u objetos
+
+Propósito:
+     Creacional: Proceso de creación de objetos
+     Estructural: aplica composición entre clases u objetos
+     Comportamiento: La forma en la que clases u objetos se reparten responsabilidades
+
+Nos dividimos en 6 grupos e investigamos patrones, a mí me fue asignado facade.
