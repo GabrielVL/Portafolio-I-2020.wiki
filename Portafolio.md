@@ -135,6 +135,8 @@ También se puede crear un prototipo, en donde se crea una versión muy básica 
 
 ### Patrones de diseño
 
+_Se realiza quiz 2_
+
 Un patrón es una regularidad discernible (algo que se repite y se puede entender) en el mundo real o en el diseño humano. Un diseñador experto sabe que no se deben resolver todos los problemas empezando desde 0. No reinventar la rueda. También reutilizan soluciones que se han utilizado en el pasado.
 Un patrón de diseño es una solución general reutilizable para un problema recurrente en un contexto de diseño de software. Un patron contiene una descripción de una comunicación de objetos y clases customizadas para resolver un problema general de diseño en un contexto particular.
 Un patrón puede ser pensado como buena práctica, una solución probada para un problema.
@@ -147,3 +149,23 @@ Propósito:
      Comportamiento: La forma en la que clases u objetos se reparten responsabilidades
 
 Nos dividimos en 6 grupos e investigamos patrones, a mí me fue asignado facade.
+
+## Semana 4, Día 8 (6 de marzo)
+
+Patrones creacionales:
+* Ocultan el proceso en el que crean instancias.
+* Encapsula las clases concretas que usa el sistema.
+
+* Singleton: Asegura de que se cree únicamente una instancia por clase. Aplica cuando necesita una instancia por clase.
+* Abstract factory: Crea una interfaz para crear familias de objetos relacionados o dependientes sin especificar su clase correcta. Se crea una instancia de un ConcreteFactory que crea objetos con una implementación particular. Se aplica cuando un sistema debe ser independiente de cómo sus productos se crean, componen o representan; o cuando un sistema deba ser configurado con una de múltiples familias de productos.
+
+Patrones estructurales: Se preocupan por cómo las clases y los objetos están compuestos para formar grandes estructuras. Describe formas de componer objetos para realizar nuevas funciones.
+
+* Facade: proporciona una interfaz unificada a una serie de interfaces en un subsistema. Define una interfaz de mayor nivel que hace que un subsistema sea más fácil de usar. Se aplica cuando se quiere proveer una interfaz simple a un subsistema complejo; dar una vista simple por defecto de los subsistemas que es suficientemente bueno para los clientes; cuando existen muchas dependencias entre clientes y las clases de implementación al desacomplar el subsistema de clientes. Consecuancias: provoca bajo acoplamiento entre el cliente y los subsistemas.
+* Adapter: hace que dos clases puedan trabajar en conjunto de una forma en la que no podían hacerlo anteriormente. Aplica cuando se quiere usar una clase que ya existe que tiene una interfaz que no es compatible con la clase que se necesita.
+
+Patrones de comportamiento: Trabaja en la asignación de responsabilidades de varios objetos para lograr obtener nuevas funcionalidades.
+
+* Observer: Se tiene una dependencia de una clase a muchas otras, donde si cambia esa única clase se le notifica a las otras clases. Aplica cuando el cambio de un objeto implique cambiar la información de muchos otros, sin saber la cantidad de objetos que se tenga que cambiar. Como consecuencia, se desacopla el subject del observer y soporta comunicaciones masivas; además es complicado conocer qué cambió para el observer.
+
+_Tarea moral: investigar qué es un patrón de arquitectura, específicamente MVC (Model View Controller)_
