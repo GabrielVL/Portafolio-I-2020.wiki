@@ -135,8 +135,6 @@ También se puede crear un prototipo, en donde se crea una versión muy básica 
 
 ### Patrones de diseño
 
-_Se realiza quiz 2_
-
 Un patrón es una regularidad discernible (algo que se repite y se puede entender) en el mundo real o en el diseño humano. Un diseñador experto sabe que no se deben resolver todos los problemas empezando desde 0. No reinventar la rueda. También reutilizan soluciones que se han utilizado en el pasado.
 Un patrón de diseño es una solución general reutilizable para un problema recurrente en un contexto de diseño de software. Un patron contiene una descripción de una comunicación de objetos y clases customizadas para resolver un problema general de diseño en un contexto particular.
 Un patrón puede ser pensado como buena práctica, una solución probada para un problema.
@@ -151,6 +149,8 @@ Propósito:
 Nos dividimos en 6 grupos e investigamos patrones, a mí me fue asignado facade.
 
 ## Semana 4, Día 8 (6 de marzo)
+
+_Se realiza quiz 2_
 
 Patrones creacionales:
 * Ocultan el proceso en el que crean instancias.
