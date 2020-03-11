@@ -66,8 +66,8 @@ Formas formales de hacer nuestro trabajo
 * Estándares y frameworks
 * Buenas prácticas
 * Herramientas
-* ** Diagrama de clases**
-* ** Patrones de diseño**
+* **Diagrama de clases**
+* **Patrones de diseño**
 
 Unified Modeling Language (UML): Lenguaje estándar para escribir planos de software. Da un estándar profesiional para crear artefactos durante el SDLC (Software Development Life Cycle). Notación formal al desarrollo de software para ingenieros en computadores, como los planos para un arquitecto.
 
@@ -169,3 +169,20 @@ Patrones de comportamiento: Trabaja en la asignación de responsabilidades de va
 * Observer: Se tiene una dependencia de una clase a muchas otras, donde si cambia esa única clase se le notifica a las otras clases. Aplica cuando el cambio de un objeto implique cambiar la información de muchos otros, sin saber la cantidad de objetos que se tenga que cambiar. Como consecuencia, se desacopla el subject del observer y soporta comunicaciones masivas; además es complicado conocer qué cambió para el observer.
 
 _Tarea moral: investigar qué es un patrón de arquitectura, específicamente MVC (Model View Controller)_
+
+## Semana 5, Día 9 (11 de marzo)
+
+**Patrones de arquitectura**
+
+La arquitectura involucra definir los componentes del sistema. Los componentes son las piezas del sistema. Antes de que empiece el diseño, los arquitectos de software definen la arquitectura del sistema. La arquitectura está en un nivel más alto que el diseño, por lo tanto los patrones de diseño no se consideeran en esta fase.
+
+**Model-View-Controller:** MVC es uno de los patrones más utilizados para implementar en las interfaces de usuario.
+* El **controller** envía comandos al modelo para actualizar el estado del modelo. También puede enviar comandos al view para actualizar la representación del modelo. Contiene la lógica principal de la aplicación y el flujo de la interacción de usuario.
+* El **model** almacena los datos del controller y los pone en el view. Cuando los datos cambian, el controller actualiza el modelo. El modelo usualmente representa la tabla de base de datos o otra fuente de data persistente.
+* El **view** le pide la información al model para generar un output de la representación del usuario.
+
+_Investigar qué son arreglos, matrices y listas y sus diferencias_
+
+**Abstract Data Type (ADT):** Son abstracciones matemáticas a las que se le asocian una serie de operaciones. Los tipos de datos son lso integers, booleanos, reales, etc. Cuando pensamos en ADTs pensamos en listas, colas, sets y grafos. Como cualquier otro tipo de datos, los ADTs tiene operaciones como add, remove, contains, etc. Las clases pueden ser usadas para implementar ADTs porque permiten esconder los detalles de la implementación. Al hacer operaciones en el ADT solo se llaman métodos de la clase. la soperaciones que esté en el ADT son desición del programador. Cuando se implementa el ADT hay que tener cuidado y no exponer los detalles de la implementación.
+
+* Arreglos: No existe la palabra array para declarar un arreglo.
