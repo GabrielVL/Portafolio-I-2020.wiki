@@ -185,4 +185,11 @@ _Investigar qué son arreglos, matrices y listas y sus diferencias_
 
 **Abstract Data Type (ADT):** Son abstracciones matemáticas a las que se le asocian una serie de operaciones. Los tipos de datos son lso integers, booleanos, reales, etc. Cuando pensamos en ADTs pensamos en listas, colas, sets y grafos. Como cualquier otro tipo de datos, los ADTs tiene operaciones como add, remove, contains, etc. Las clases pueden ser usadas para implementar ADTs porque permiten esconder los detalles de la implementación. Al hacer operaciones en el ADT solo se llaman métodos de la clase. la soperaciones que esté en el ADT son desición del programador. Cuando se implementa el ADT hay que tener cuidado y no exponer los detalles de la implementación.
 
-* Arreglos: No existe la palabra array para declarar un arreglo.
+## Semana 5, Día 10 (13 de marzo)
+
+_Discutimos la posibilidad de hacer clases virtuales y aplazamos el primer trabajo del portafolio_
+
+* Arreglos: Se declara así: > int[] num = new int[5]
+No existe la palabra array para declarar un arreglo. Cambiar el tamaño o insertar algo en un array es costoso, ya que hay que crear otro array con el tamaño nuevo y pasar todos los datos del nuevo. Además, los datos en el array están en orden secuencial en memoria (seguidos).
+
+* Matrices: Puede ser visto como un arreglo bidimensional, o como un arreglo dentro de otro.
