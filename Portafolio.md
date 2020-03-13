@@ -195,3 +195,5 @@ _Discutimos la posibilidad de hacer clases virtuales y aplazamos el primer traba
 
 * Lista enlazada: Estructura de datos lineal donde cada elemento (nodo) son objetos por separado y no necesariamente están secuencial en memoria. Es una estructura de datos dinámica, ya que el tamaño no es fijo y la lista puede crecer o disminuir cuando quiera. Un nodo contiene un campo de datos que es una referencia a otro nodo; de esta manera se enlazan los nodos. Cada nodo está compuesto de un dato y de una referencia a otro nodo de la lista.
 ![](http://www.calcifer.org/documentos/librognome/img/lista.png)
+Al insertar un nuevo nodo en la lista, primero hago que el nuevo nodo apunte donde queramos y luego que el nodo existente apunte hacia el nodo nuevo.
+Para borrar un elemento, Hacemos que el elemento anterior al que queremos borrar apunte a `anterior.next.next()`
