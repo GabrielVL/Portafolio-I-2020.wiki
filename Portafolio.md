@@ -191,4 +191,7 @@ _Discutimos la posibilidad de hacer clases virtuales y aplazamos el primer traba
 
 * Arreglos: Se declara así: `int[] num = new int[5]` No existe la palabra array para declarar un arreglo. Cambiar el tamaño o insertar algo en un array es costoso, ya que hay que crear otro array con el tamaño nuevo y pasar todos los datos del nuevo. Además, los datos en el array están en orden secuencial en memoria (seguidos).
 
-* Matrices: Puede ser visto como un arreglo bidimensional, o como un arreglo dentro de otro.
+* Matrices: Se declara así: `int[][] num = new int[5][4]` Puede ser visto como un arreglo bidimensional, o como un arreglo dentro de otro.
+
+* Lista enlazada: Estructura de datos lineal donde cada elemento (nodo) son objetos por separado y no necesariamente están secuencial en memoria. Es una estructura de datos dinámica, ya que el tamaño no es fijo y la lista puede crecer o disminuir cuando quiera. Un nodo contiene un campo de datos que es una referencia a otro nodo; de esta manera se enlazan los nodos. Cada nodo está compuesto de un dato y de una referencia a otro nodo de la lista.
+![](http://www.calcifer.org/documentos/librognome/img/lista.png)
