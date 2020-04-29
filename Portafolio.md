@@ -107,7 +107,8 @@ Tarea moral: buscar diferencia entre composición y agregación
 
 Tuvimos una tutoría con Eduardo en vez de tener la clase tradicional con Noguera, creando una clase Hilo, Servidor y Cliente para ver sockets con mayor detalle.
 
-## Semana 4, Día 7 (4 de marzo)
+## Semana 4, Día 7 (4 de marzo) 
+**Nota: las clases se reaunidan a partir de esta semana se reanudan las clases después de la cuarentena el 4/29/2020. Como esta bitácora está en orden cronológico, los apuntes de repaso estarán más abajo**
 
 Cumplimos con la tarea moral; la diferencia entre composición y agregación es que la composición es una relación **fuerte**, lo que hace que el objeto deje de existir o funcionar cuando pierde las relaciones, en cambio en la agregación se mantiene el objeto aunque pierda sus relaciones.
 
@@ -197,3 +198,11 @@ _Discutimos la posibilidad de hacer clases virtuales y aplazamos el primer traba
 ![](http://www.calcifer.org/documentos/librognome/img/lista.png)
 Al insertar un nuevo nodo en la lista, primero hago que el nuevo nodo apunte donde queramos y luego que el nodo existente apunte hacia el nodo nuevo.
 Para borrar un elemento, Hacemos que el elemento anterior al que queremos borrar apunte a `anterior.next.next()`
+
+## **Inicia la cuarentena el 15 de marzo**
+
+## **Repaso** Semana 4, Día 7 (29 de abril)
+
+Reanudamos el curso con un repaso, empezando desde 2 semanas antes de que empezara la cuarentera (en semana 4). Hablamos un poco de como va a estar modelada la clase virtual
+
+Vimos paradigmas de programación con una sopa de letras y los conceptos de POO con un crucigrama.
