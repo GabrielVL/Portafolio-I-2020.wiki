@@ -199,10 +199,13 @@ _Discutimos la posibilidad de hacer clases virtuales y aplazamos el primer traba
 Al insertar un nuevo nodo en la lista, primero hago que el nuevo nodo apunte donde queramos y luego que el nodo existente apunte hacia el nodo nuevo.
 Para borrar un elemento, Hacemos que el elemento anterior al que queremos borrar apunte a `anterior.next.next()`
 
-## **Inicia la cuarentena el 15 de marzo**
+# **Inicia la cuarentena el 15 de marzo**
 
 ## **Repaso** Semana 4, Día 7 (29 de abril)
 
 Reanudamos el curso con un repaso, empezando desde 2 semanas antes de que empezara la cuarentera (en semana 4). Hablamos un poco de como va a estar modelada la clase virtual
 
 Vimos paradigmas de programación con una sopa de letras y los conceptos de POO con un crucigrama.
+
+## **Repaso** Semana 5, Día 8 (6 de mayo)
+
