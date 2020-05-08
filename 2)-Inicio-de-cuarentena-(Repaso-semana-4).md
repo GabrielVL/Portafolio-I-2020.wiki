@@ -11,4 +11,12 @@ Vimos paradigmas de programación con una sopa de letras y los conceptos de POO 
 El viernes fue libre por el día del trabajador. Acordamos en hacer un kahoot al inicio de cada clase para repasar la materia de la clase pasada.
 
 + UML, diagrama de clases, sus relaciones
-+ diseño orientado a objetos
++ Diseño orientado a objetos
+
+## **Repaso** Semana 5, Día 9 (8 de mayo)
+
+Empezamos la clase con un kahoot repasando la materia de la clase pasada.
+
++ Patrones de diseño y sus tipos, patrones de arquitectura (MVC)
+
+También creamos en grupos de 5 el diagrama de clases que tendría un supermercado (nosotros lo representamos como uno en línea)
