@@ -20,3 +20,18 @@ Empezamos la clase con un kahoot repasando la materia de la clase pasada.
 + Patrones de diseño y sus tipos, patrones de arquitectura (MVC)
 
 También creamos en grupos de 5 el diagrama de clases que tendría un supermercado (nosotros lo representamos como uno en línea)
+
+## Semana 6, Día 10 (13 de mayo)
+
+
+
+Vimos la diferencia entre un modelo de dominio y un diagrama de clases, armando primero el modelo y después convirtiéndolo en un diagrama. Además, empesamos a ver Abstract Data types (ADT) que son lists , queues, sets & graphs. También tienen operaciones asociadas, como add, remove o contains. No es un concepto de POO.
++ Arrays: Tienen un límite de tamaño y no tienen una palabra específica para declararlo
+`int[] a; int a[]; int[] a = new int[10]; int[] b = {5, 4, 2, 1};`
+Los datos del array están guardados secuencialmente en memoria. Cambiar el tamaño del array es costoso, ya que hay que crear otro array con el tamaño nuevo.
++ Matrices: Arrays en dos dimensiones
++ Listas enlazadas: Cada nodo en la lista es un objeto separado y no está guardado secuencialmente en memoria. Cada nodo contiene una referencia a otro nodo, además del dato que guarda. Cada lista guarda el primer nodo que contiene.
+++ Insertar:
+![](https://encrypt3d.files.wordpress.com/2010/11/insert_into_sorted_list.png?w=584)
+++ Eliminar:
+![](https://media.geeksforgeeks.org/wp-content/cdn-uploads/gq/2014/05/Linkedlist_deletion.png)
