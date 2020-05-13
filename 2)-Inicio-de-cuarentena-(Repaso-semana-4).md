@@ -31,7 +31,10 @@ Vimos la diferencia entre un modelo de dominio y un diagrama de clases, armando 
 Los datos del array están guardados secuencialmente en memoria. Cambiar el tamaño del array es costoso, ya que hay que crear otro array con el tamaño nuevo.
 + Matrices: Arrays en dos dimensiones
 + Listas enlazadas: Cada nodo en la lista es un objeto separado y no está guardado secuencialmente en memoria. Cada nodo contiene una referencia a otro nodo, además del dato que guarda. Cada lista guarda el primer nodo que contiene.
-++ Insertar:
+
+Insertar:
+
 ![](https://encrypt3d.files.wordpress.com/2010/11/insert_into_sorted_list.png?w=584)
-++ Eliminar:
+Eliminar:
+
 ![](https://media.geeksforgeeks.org/wp-content/cdn-uploads/gq/2014/05/Linkedlist_deletion.png)
