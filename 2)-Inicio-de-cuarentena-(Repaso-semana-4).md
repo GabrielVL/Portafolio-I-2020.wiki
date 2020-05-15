@@ -35,6 +35,7 @@ Los datos del array están guardados secuencialmente en memoria. Cambiar el tama
 Insertar:
 
 ![](https://encrypt3d.files.wordpress.com/2010/11/insert_into_sorted_list.png?w=584)
+
 Eliminar:
 
 ![](https://media.geeksforgeeks.org/wp-content/cdn-uploads/gq/2014/05/Linkedlist_deletion.png)
