@@ -30,7 +30,7 @@ Vimos la diferencia entre un modelo de dominio y un diagrama de clases, armando 
 `int[] a; int a[]; int[] a = new int[10]; int[] b = {5, 4, 2, 1};`
 Los datos del array están guardados secuencialmente en memoria. Cambiar el tamaño del array es costoso, ya que hay que crear otro array con el tamaño nuevo.
 + Matrices: Arrays en dos dimensiones
-+ Listas enlazadas: Cada nodo en la lista es un objeto separado y no está guardado secuencialmente en memoria. Cada nodo contiene una referencia a otro nodo, además del dato que guarda. Cada lista guarda el primer nodo que contiene.
++ Listas enlazadas: Cada nodo en la lista es un objeto separado y no está guardado secuencialmente en memoria. Cada nodo contiene una referencia a otro nodo, además del dato que guarda. Cada lista guarda el primer nodo que contiene. Existen varios tipos.
 
 Insertar:
 
@@ -39,3 +39,22 @@ Insertar:
 Eliminar:
 
 ![](https://media.geeksforgeeks.org/wp-content/cdn-uploads/gq/2014/05/Linkedlist_deletion.png)
+
+## Semana 6, Día 11 (15 de mayo)
+
+Seguimos repasando métodos de la lista enlazada simple, viendo cómo funciona el código.
+
+Tipos de listas enlazadas:
++ Linked List: La versión básica de la lista contiene una referencia a su primer nodo, y cada nodo contiene una referencia al nodo próximo.
++ Double Ended List: Además de tener la referencia al primer nodo, contiene una referencia al último para no recorrer toda la lista para añadir un nodo al final.
++ Doubly List: Cada nodo, además de tener una referencia al nodo próximo, tiene una referencia al nodo anterior. Una desventaja es que hay que trabajar más punteros a la hora de crear métodos, además de que los nodos ocupan un poco más de espacio.
+
+Insertar:
+
+![](https://media.geeksforgeeks.org/wp-content/cdn-uploads/gq/2014/03/DLL_add_middle1.png)
+
+Eliminar:
+
+![](https://qph.fs.quoracdn.net/main-qimg-75a51d92dfcf8b7c4b85e98b36b0b761-c)
+
++ Circular List: El último nodo tiene una referencia al primero, por lo tanto ninguno referencia a null, lo que significa que no tiene final.
