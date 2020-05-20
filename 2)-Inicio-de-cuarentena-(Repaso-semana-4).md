@@ -58,3 +58,21 @@ Eliminar:
 ![](https://qph.fs.quoracdn.net/main-qimg-75a51d92dfcf8b7c4b85e98b36b0b761-c)
 
 + Circular List: El último nodo tiene una referencia al primero, por lo tanto ninguno referencia a null, lo que significa que no tiene final.
+
+## Semana 7, Día 12 (20 de mayo)
+
+Pilas (Stack): apilan los elementos que se van añadiendo, como una pila de platos. Last in, first out (LIFO)
+
+Métodos:
++ Pop: quita el elemento encima de la pila.
++ Push: añade a un elemento encima de la pila.
++ Peek: obtiene el elemento encima de la pila sin quitarlo.
+
+Colas (Queues): First in, first out (FIFO). Similar a una fila en una soda. Se utiliza el método "wrapping" para añadir elementos cuando aún hay espacio pero el final está ocupado.
+
+Métodos:
++ Enqueue: qgrega un elemento a la parte trasera de la cola
++ Dequeue: quita un elemento que está al frente de la cola
++ Peek: obtiene el primer elemento de la cola
+
+Priority queue: Una cola que tiene cada elemento en una llave, enlazado a un valor de prioridad. Similar a una fila del CCSS.
