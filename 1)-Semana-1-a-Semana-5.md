@@ -108,7 +108,7 @@ Tarea moral: buscar diferencia entre composición y agregación
 Tuvimos una tutoría con Eduardo en vez de tener la clase tradicional con Noguera, creando una clase Hilo, Servidor y Cliente para ver sockets con mayor detalle.
 
 ## Semana 4, Día 7 (4 de marzo) 
-**Nota: las clases se reaunidan a partir de esta semana se reanudan las clases después de la cuarentena el 4/29/2020. Como esta bitácora está en orden cronológico, los apuntes de repaso estarán más abajo**
+**Nota: las clases se reaundan a partir de esta semana después de la cuarentena el 4/29/2020. Como esta bitácora está en orden cronológico, los apuntes de repaso estarán en la fecha indicada**
 
 Cumplimos con la tarea moral; la diferencia entre composición y agregación es que la composición es una relación **fuerte**, lo que hace que el objeto deje de existir o funcionar cuando pierde las relaciones, en cambio en la agregación se mantiene el objeto aunque pierda sus relaciones.
 
