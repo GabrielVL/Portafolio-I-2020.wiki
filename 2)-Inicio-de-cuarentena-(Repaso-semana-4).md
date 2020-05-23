@@ -81,4 +81,4 @@ Priority queue: Una cola que tiene cada elemento en una llave, enlazado a un val
 
 Hicimos el quiz 3 de patrones de diseño, diseño orientado a objetos y patrones de arquitectura (MVC)
 
-Luego practicamos listas con un método ´swap(int indexA, int IndexB)´ que cambia a los nodos según los índices que se colocan.
+Luego practicamos listas con un método `swap(int indexA, int IndexB)` que cambia a los nodos según los índices que se colocan.
