@@ -90,8 +90,15 @@ Luego practicamos listas con un método `swap(int indexA, int IndexB)` que cambi
 * Tiene un output
 * Los resultados de cada paso son definidos únicamente poer el input y el resultado que da.
 
-Algoritmos de ordenamiento:
+[Algortimos de ordenamiento](https://www.cs.usfca.edu/~galles/visualization/ComparisonSort.html):
 Al comparar estos algoritmos se define su eficiencia por medio de la rapidez en la que comparan dos valores.
 
 * [Selection sort](https://www.youtube.com/watch?v=92BfuxHn2XE)
 * [Bubble sort](https://www.youtube.com/watch?v=Cq7SMsQBEUw)
+
+
+## Semana 9, Día 15 (3 de junio)
+
+* [Insertion sort](https://www.youtube.com/watch?v=8oJS1BMKE64)
+* [Shell sort](https://www.youtube.com/watch?v=n4sk-SzGvZA)
+* [Merge sort](https://www.youtube.com/watch?v=ZRPoEKHXTJg)
