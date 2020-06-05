@@ -85,6 +85,8 @@ Luego practicamos listas con un método `swap(int indexA, int IndexB)` que cambi
 
 ## Semana 8, Día 14 (29 de mayo)
 
+Hicimos el quiz 4 de listas enlazadas
+
 ### Algortimos
 * Son efectivos, cumplen su propósito
 * Tiene un output
@@ -102,3 +104,10 @@ Al comparar estos algoritmos se define su eficiencia por medio de la rapidez en 
 * [Insertion sort](https://www.youtube.com/watch?v=8oJS1BMKE64)
 * [Shell sort](https://www.youtube.com/watch?v=n4sk-SzGvZA)
 * [Merge sort](https://www.youtube.com/watch?v=ZRPoEKHXTJg)
+
+## Semana 9, Día 16 (5 de junio)
+
+Hicimos el quiz 5 de algoritmos de ordenamiento
+
+* [Quick sort](https://www.youtube.com/watch?v=8hEyhs3OV1w)
+* [Radix sort](https://www.cs.usfca.edu/~galles/visualization/RadixSort.html)
