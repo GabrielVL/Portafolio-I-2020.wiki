@@ -111,3 +111,10 @@ Hicimos el quiz 5 de algoritmos de ordenamiento
 
 * [Quick sort](https://www.youtube.com/watch?v=8hEyhs3OV1w)
 * [Radix sort](https://www.cs.usfca.edu/~galles/visualization/RadixSort.html)
+
+## Semana 10, Día 17 (10 de junio)
+
+Algoritmos de búsqueda
+* Binary search
+* Interpolation search
+* Hash search
