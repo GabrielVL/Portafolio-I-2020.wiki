@@ -118,3 +118,26 @@ Algoritmos de búsqueda
 * Binary search
 * Interpolation search
 * Hash search
+
+## Semana 10, Día 18 (12 de junio)
+
+Estructuras de datos de almacenamiento
+
+### Árboles:
+
+* Consisten de nodos (nodes) conectados por aristas (edges).
+* Son especializaciones del grafo.
+* Son pequeños en la cima y grandes en la base.
+
+Tipos de árboles:
+* Binarios
+* Heap
+* AVL
+
+Se aplica a sistemas de archivos, organizan datos que necesitan ser buscados y, en bases de datos, los datos se almacenan en árboles B o sus varaiciones.
+
+Cuando uno **recorre (walk)** de nodo a nodo un árbol sigue una **ruta (path)**. Solo existe una **raíz (root)** en la cima, y todos los nodos (excepto la raíz) tienen **solo una** arista hacia arriba que va a otro nodo, al que se le llama nodo **padre (parent)** (los nodos abajo se les llaman **hijos (children)** y los que no tienen hijos se l es llama **nodos hoja**) y los que tienen al mismo padre se les llama **hermanos (siblings)**). El **largo (length)** de la ruta se mide contando el número de aristas de nodo a nodo. La **profundidad (depth)** de un nodo es el largo de la ruta tiene hasta la raíz. La profundidad de la raíz es zero. El **alto (height)** es el largo desde el nodo hasta su hijo que esté más abajo. Un nodo es **visitado (visited)** cuando el programa hace una operación sobre los datos del nodo, o al menos lo retorna.
+
+### Árboles binarios
+
+Es un árbol en el que cada nodo tiene máximo 2 nodos hijos: el hijo izquierdo y el derecho. si los hijos izquierdos son menores que el padre y los derechos son mayores, se le llama **árbol binario de búsqueda (binary search tree)**.
