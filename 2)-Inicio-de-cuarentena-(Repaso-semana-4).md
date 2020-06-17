@@ -141,3 +141,12 @@ Cuando uno **recorre (walk)** de nodo a nodo un árbol sigue una **ruta (path)**
 ### Árboles binarios
 
 Es un árbol en el que cada nodo tiene máximo 2 nodos hijos: el hijo izquierdo y el derecho. si los hijos izquierdos son menores que el padre y los derechos son mayores, se le llama **árbol binario de búsqueda (binary search tree)**.
+
+## Semana 11, Día 18 (17 de junio)
+
+Operaciones de árboles binarios:
+
+* contains(): retorna un true si el elemento que se recibe se encuentra en el árbol y false si no lo tiene.
+* findMin/findMax(): busca el menor o el mayor nodo del árbol
+* insert(): Se añade un elemento nuevo al árbol. Si el elemento ya existe, se actualiza el nodo o se deja intacto.
+*  delete(): elimina un nodo. Es la operación más compleja, ya que hay 3 casos diferentes: si el nodo es una hoja, si tiene un hijo y si tiene dos hijos.
