@@ -150,3 +150,9 @@ Operaciones de árboles binarios:
 * findMin/findMax(): busca el menor o el mayor nodo del árbol
 * insert(): Se añade un elemento nuevo al árbol. Si el elemento ya existe, se actualiza el nodo o se deja intacto.
 *  delete(): elimina un nodo. Es la operación más compleja, ya que hay 3 casos diferentes: si el nodo es una hoja, si tiene un hijo y si tiene dos hijos.
+
+## Semana 11, Día 19 (19 de junio)
+
+### Árboles AVL
+
+Árbol binario que siempre está balanceado. Si se le añade un elemento que altera su balance, busca el balance por su cuenta. Esto es gracias a un factor de balance que tiene cada nodo, definido por la altura del subárbol derecho menos la altura del subárbol izquierdo. Si el factor de balance es -1, 0 o 1 en todos los nodos, el árbol está balanceado.
