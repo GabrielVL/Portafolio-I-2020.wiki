@@ -156,3 +156,21 @@ Operaciones de árboles binarios:
 ### Árboles AVL
 
 Árbol binario que siempre está balanceado. Si se le añade un elemento que altera su balance, busca el balance por su cuenta. Esto es gracias a un factor de balance que tiene cada nodo, definido por la altura del subárbol derecho menos la altura del subárbol izquierdo. Si el factor de balance es -1, 0 o 1 en todos los nodos, el árbol está balanceado.
+
+## Semana 12, Día 20 (24 de junio)
+
+El árbol AVL contiene métodos de rotaciones para balancear el árbol cuando se inserta o se elimina un nodo. Left-left y right-right hacen una sola rotación, mientras que right-left y left-right hacen doble rotación.
+
+### Árboles splay
+
+Árbol binario de busca que usa el principio de localidad. Contiene las rotaciones zig, zig-zig y zig-zag que son iguales a las rotaciones simples del árbol AVL.
+
+### Árboles heap
+
+Árbol binario que se implementa con colas de prioridad (priority queues). Se puede hacer con arrays.
+
+* Está completo: todos los nodos están ocupados de izquierda a derecha.
+* Se puede implementar como array
+* Satisface la condición heap: Los nodos padre tienen que ser mayores que sus hijos.
+* Siempre se elimina el nodo que es mayor que todos, luego se mueve el último a la raíz y se mueve hasta que llegue donde pertenece.
+* Siempre se inserta al final y se va moviendo a donde pertenece.
