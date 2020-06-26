@@ -188,4 +188,5 @@ Un árbol B de órden m tiene las siguientes características:
 
 * Todos sus nodos hoja están en el mismo nivel.
 * Todas las páginas internas excepto la raíz van a tener un máximo de m branches y un mínimo de m/2 branches
+
 [inserción](https://www.cs.usfca.edu/~galles/visualization/BTree.html)
