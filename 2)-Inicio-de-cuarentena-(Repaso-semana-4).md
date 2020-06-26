@@ -174,3 +174,18 @@ El árbol AVL contiene métodos de rotaciones para balancear el árbol cuando se
 * Satisface la condición heap: Los nodos padre tienen que ser mayores que sus hijos.
 * Siempre se elimina el nodo que es mayor que todos, luego se mueve el último a la raíz y se mueve hasta que llegue donde pertenece.
 * Siempre se inserta al final y se va moviendo a donde pertenece.
+
+## Semana 12, Día 21 (26 de junio)
+
+### Árboles n-arios (n-ary)
+
+Árbol con una cantidad arbitraria de hijos. Son más difíciles de implementar que lso binarios. Le brinda acceso al hijo que está más a la izquierda y a partir de él se accede a los demás nodos, como una lista.
+
+### Árboles B
+
+Mientras que los demás árboles se almacenan en la memoria RAM, este árbol utiliza el almacenamiento de memoria secundario, lo que significa que dura más en ser accesado. Se utiliza cuando haya que guardar demasiados datos.
+Un árbol B de órden m tiene las siguientes características:
+
+* Todos sus nodos hoja están en el mismo nivel.
+* Todas las páginas internas excepto la raíz van a tener un máximo de m branches y un mínimo de m/2 branches
+[inserción](https://www.cs.usfca.edu/~galles/visualization/BTree.html)
