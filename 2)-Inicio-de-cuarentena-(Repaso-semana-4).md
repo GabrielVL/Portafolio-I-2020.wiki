@@ -163,7 +163,7 @@ El árbol AVL contiene métodos de rotaciones para balancear el árbol cuando se
 
 ### Árboles splay
 
-Árbol binario de busca que usa el principio de localidad. Contiene las rotaciones zig, zig-zig y zig-zag que son iguales a las rotaciones simples del árbol AVL.
+Árbol binario de busca que usa el principio de localidad, lo que hace que el último nodo que fue accedido pase a ser la raíz. Contiene las rotaciones zig, zig-zig y zig-zag que son iguales a las rotaciones simples del árbol AVL.
 
 ### Árboles heap
 
