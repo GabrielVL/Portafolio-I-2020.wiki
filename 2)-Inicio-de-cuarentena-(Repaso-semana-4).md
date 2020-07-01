@@ -189,4 +189,18 @@ Un árbol B de órden m tiene las siguientes características:
 * Todos sus nodos hoja están en el mismo nivel.
 * Todas las páginas internas excepto la raíz van a tener un máximo de m branches y un mínimo de m/2 branches
 
-[inserción](https://www.cs.usfca.edu/~galles/visualization/BTree.html)
+[inserción y borrado](https://www.cs.usfca.edu/~galles/visualization/BTree.html)
+
+## Semana 13, Día 22 (1° de julio)
+
+### Árboles B+
+
+* Variacón del árbol B
+* Los datos solo están almacendaos en las hojas
+* Los nodos internos tienen llaves de los datos en las hojas
+
+### Árboles B*
+
+* Variacón del árbol B
+* Todos los nodos excepto la raíz tienen m hijos
+* Su inserción es más compleja, ya que hace rotaciones en vez de dividir los nodos
