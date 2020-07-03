@@ -204,3 +204,11 @@ Un árbol B de órden m tiene las siguientes características:
 * Variacón del árbol B
 * Todos los nodos excepto la raíz tienen m hijos
 * Su inserción es más compleja, ya que hace rotaciones en vez de dividir los nodos
+
+## Semana 13, Día 22 (1° de julio)
+
+### Árbol de expresión
+
+* Cada hoja tiene un operando
+* La raíz y los nodos internos son operadores
+* Existen varias maneras de interpretarlo: infix, prefix, postfix
