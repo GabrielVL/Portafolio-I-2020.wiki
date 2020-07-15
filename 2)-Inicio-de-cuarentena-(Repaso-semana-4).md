@@ -227,4 +227,4 @@ Estructura de datos en donde existen varias rutras entre sus nodos. Un grafo est
 
 Existen varios métodos para recorrer un grafo:
 * Breadth-First (FIFO, utiliza una cola)
-* Depth-Fisrst (LIFO, utiliza una pila)
+* Depth-First (LIFO, utiliza una pila)
