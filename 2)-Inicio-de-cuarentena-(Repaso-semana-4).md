@@ -212,3 +212,19 @@ Un árbol B de órden m tiene las siguientes características:
 * Cada hoja tiene un operando
 * La raíz y los nodos internos son operadores
 * Existen varias maneras de interpretarlo: infix, prefix, postfix
+
+## Semana 14, Día 23 (15 de julio)
+
+### Grafos
+
+Estructura de datos en donde existen varias rutras entre sus nodos. Un grafo está compuesto por vértices, nodos o puntos, y aristas, arcos o líneas. Un grafo se denota como G = {V, A}.
+
+* Un grafo puede ser dirigido o no dirigido. El dirigido tiene rutas con dirección, mientras que en el no dirigido las rutas van a ambas direcciones.
+* Los grafos pueden tener peso, en los que se le asigna un valor a cada ruta.
+* Una ruta simple entre dos nodos es cuando ningún nodo se repite en esta ruta.
+* Un grafo es conectado si extiste una ruta para llegar a cada uno de sus nodos desde cualquier nodo. Además, es fuertemente conectado si además de ser conectado, es dirigido.
+* La matriz de adyacencia muestra la conexión que existe entre los nodos de un grafo, mostrando un 1 si existe conexión y 0 si no existe conexión. Los grafos con peso contienen el valor del peso en vez de un 1 cuando se muestra una conexión.
+
+Existen varios métodos para recorrer un grafo:
+* Breadth-First (FIFO, utiliza una cola)
+* Depth-Fisrst (LIFO, utiliza una pila)
