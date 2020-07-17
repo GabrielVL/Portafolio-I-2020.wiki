@@ -228,3 +228,13 @@ Estructura de datos en donde existen varias rutras entre sus nodos. Un grafo est
 Existen varios métodos para recorrer un grafo:
 * Breadth-First (FIFO, utiliza una cola)
 * Depth-First (LIFO, utiliza una pila)
+
+## Semana 14, Día 24 (17 de julio)
+
+### Algortimos para encontrar la ruta más corta en un grafo
+
+Dijkstra
+
+* Se utiliza en con peso, preferiblemente en grafos dirigidos.
+* Se suma el peso de la ruta más corta.
+* Sirva para encontrar la ruta más corta de un nodo en específico a cualquiera de los demás nodos.
