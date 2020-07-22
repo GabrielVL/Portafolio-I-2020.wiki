@@ -238,3 +238,10 @@ Dijkstra
 * Se utiliza en con peso, preferiblemente en grafos dirigidos.
 * Se suma el peso de la ruta más corta.
 * Sirva para encontrar la ruta más corta de un nodo en específico a cualquiera de los demás nodos.
+
+## Semana 15, Día 25 (22 de julio)
+
+Floyd
+
+* Utiliza programación dinámica para encontrar la ruta más corta de cualquier nodo a cualquier otro nodo
+* Si no existe unión entre nodos, se marcar el valor de la ruta entre ellos como infinito
