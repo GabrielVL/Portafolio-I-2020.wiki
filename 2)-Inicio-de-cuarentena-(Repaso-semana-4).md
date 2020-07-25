@@ -245,3 +245,7 @@ Floyd
 
 * Utiliza programación dinámica para encontrar la ruta más corta de cualquier nodo a cualquier otro nodo
 * Si no existe unión entre nodos, se marcar el valor de la ruta entre ellos como infinito
+
+## Semana 15, Día 26 (24 de julio)
+
+Warshall
