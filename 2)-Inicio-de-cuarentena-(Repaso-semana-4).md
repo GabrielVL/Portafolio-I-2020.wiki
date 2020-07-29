@@ -249,3 +249,15 @@ Floyd
 ## Semana 15, Día 26 (24 de julio)
 
 Warshall
+
+*Se utiliza para encontrar la ruta más corta de cualquier nodo a cualquier nodo
+
+## Semana 16, Día 27 (29 de julio)
+
+Árbol de expansión mínima
+
+Es una sección del grafo que contiene las rutas con la suma de los pesos mínimos
+* No tiene ciclos
+* Solo existe una ruta entre dos vértices del árbol
+* Si una ruta se añade en cualquier lugar, se forma un ciclo
+* Se obtiene con el algoritmo de Prim o el de Kruskal
