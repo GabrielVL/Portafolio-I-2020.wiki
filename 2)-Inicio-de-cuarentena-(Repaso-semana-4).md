@@ -250,7 +250,8 @@ Floyd
 
 Warshall
 
-*Se utiliza para encontrar la ruta más corta de cualquier nodo a cualquier nodo
+* Calcula la matriz de las rutas de un grafo.
+* Solo dice si hay comunicación o no con un par de nodos.
 
 ## Semana 16, Día 27 (29 de julio)
 
